@@ -403,9 +403,14 @@ static const char DATA_ESPEASY_DEFAULT_MIN_CSS[] PROGMEM = {
  #######################################################################################################
  */
 
-#define CONTROLLER_SET_NONE
-#define NOTIFIER_SET_NONE
-#define PLUGIN_SET_NONE
+#define CONTROLLER_SET_NORMAL
+#define NOTIFIER_SET_NORMAL
+#define PLUGIN_SET_NORMAL
+
+#define USES_P016 // Communication - IR Receive
+#define USES_P035 // Communication - IR Transmit
+#define P016_P035_Extended_AC
+
 
 
 /*
@@ -452,9 +457,6 @@ static const char DATA_ESPEASY_DEFAULT_MIN_CSS[] PROGMEM = {
 // #define USES_P032   // MS5611 (GY-63)
 // #define USES_P033   // Dummy Device
 // #define USES_P034   // DHT12
-#define USES_P016 // Communication - IR Receive
-#define USES_P035 // Communication - IR Transmit
-#define P035_FEATURE_SEND_AC 1
 // #define USES_P036   // OLED SSD1306/SH1106 Framed
 // #define P036_FEATURE_DISPLAY_PREVIEW   1 // Enable Preview feature, shows on-display content on Devices overview page
 // #define P036_FEATURE_ALIGN_PREVIEW     1 // Enable center/right-align feature when preview is enabled (auto-disabled for 1M builds)
