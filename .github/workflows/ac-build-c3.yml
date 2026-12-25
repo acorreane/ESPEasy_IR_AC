@@ -1,0 +1,32 @@
+name: Build Custom ESP32-C3 IRext
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-c3:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar codigo
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Instalar PlatformIO
+        run: |
+          pip install -U pioarduino
+          pip install -r requirements.txt
+
+      - name: Compilar ESP32-C3 IR
+        env:
+          PLATFORMIO_BUILD_FLAGS: "-DUSE_CUSTOM_H -DP035_FEATURE_SEND_AC=1"
+        run: platformio run -e custom_IR_ESP32c3_4M316k
+
+      - name: Disponibilizar arquivo .bin
+        uses: actions/upload-artifact@v4
+        with:
+          name: ESPEasy-ESP32C3-IRext
+          path: build_output/bin/*.bin
