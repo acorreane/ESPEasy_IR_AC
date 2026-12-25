@@ -422,19 +422,19 @@ static const char DATA_ESPEASY_DEFAULT_MIN_CSS[] PROGMEM = {
 // #define FEATURE_SERVO  1   // Uncomment and set to 0 to explicitly disable SERVO support
 
 
-// #define USES_P001   // Switch
-// #define USES_P002   // ADC
-// #define USES_P003   // Pulse
-// #define USES_P004   // 1-Wire Temperature (Dallas/Maxim DS18B20)
-// #define USES_P005   // DHT11/12/22 SONOFF2301/7021/MS01
+ #define USES_P001   // Switch
+ #define USES_P002   // ADC
+ #define USES_P003   // Pulse
+ #define USES_P004   // 1-Wire Temperature (Dallas/Maxim DS18B20)
+ #define USES_P005   // DHT11/12/22 SONOFF2301/7021/MS01
 // #define USES_P006   // BMP085/180
 // #define USES_P007   // PCF8591
-// #define USES_P008   // Wiegand (RFID)
+ #define USES_P008   // Wiegand (RFID)
 // #define USES_P009   // MCP23017
 
 // #define USES_P010   // BH1750
 // #define USES_P011   // ProMini Extender
-// #define USES_P012   // LCD2004
+ #define USES_P012   // LCD2004
 // #define USES_P013   // HC-SR04/RCW-0001
 // #define USES_P014   // SI70xx/HTU21D
 // #define USES_P015   // TSL2561
@@ -445,29 +445,29 @@ static const char DATA_ESPEASY_DEFAULT_MIN_CSS[] PROGMEM = {
 // #define USES_P020   // Ser2Net
 // #define USES_P021   // Level Control
 // #define USES_P022   // PCA9685
-// #define USES_P023   // OLED SSD1306
+ #define USES_P023   // OLED SSD1306
 // #define USES_P024   // MLX90614
 // #define USES_P025   // ADS1x15
 // #define USES_P026   // SysInfo
 // #define USES_P027   // INA219
 // #define USES_P028   // BMx280
-// #define USES_P029   // Domoticz MQTT Helper
+ #define USES_P029   // Domoticz MQTT Helper
 
 // #define USES_P031   // SHT1x
 // #define USES_P032   // MS5611 (GY-63)
-// #define USES_P033   // Dummy Device
-// #define USES_P034   // DHT12
-// #define USES_P036   // OLED SSD1306/SH1106 Framed
+ #define USES_P033   // Dummy Device
+ #define USES_P034   // DHT12
+ #define USES_P036   // OLED SSD1306/SH1106 Framed
 // #define P036_FEATURE_DISPLAY_PREVIEW   1 // Enable Preview feature, shows on-display content on Devices overview page
 // #define P036_FEATURE_ALIGN_PREVIEW     1 // Enable center/right-align feature when preview is enabled (auto-disabled for 1M builds)
 // #define P036_ENABLE_TICKER   1 // Enable ticker function
-// #define USES_P037   // MQTT Import
+ #define USES_P037   // MQTT Import
 //   #define P037_MAPPING_SUPPORT 1 // Enable Value mapping support
 //   #define P037_FILTER_SUPPORT  1 // Enable filtering support
 //   #define P037_JSON_SUPPORT    1 // Enable Json support
-// #define USES_P038   // NeoPixel
+ #define USES_P038   // NeoPixel
 //   #define P038_FEATURE_NEOPIXELFOR 1 // Enable NeoPixelFor/NeoPixelForHSV commands (default enabled for ESP32)
-// #define USES_P039   // Thermocouple
+ #define USES_P039   // Thermocouple
 
 // #define USES_P040   // RFID - ID12LA/RDM6300
 // #define USES_P041   // NeoPixel (Word Clock)
@@ -522,7 +522,7 @@ static const char DATA_ESPEASY_DEFAULT_MIN_CSS[] PROGMEM = {
 // #define USES_P084   // VEML6070
 // #define USES_P085   // AcuDC24x
 // #define USES_P086   // Receiving values according Homie convention. Works together with C014 Homie controller
-// #define USES_P087   // Serial Proxy
+ #define USES_P087   // Serial Proxy
 // #define USES_P088   // HeatpumpIR
 // #define USES_P089   // Ping
 
@@ -646,15 +646,15 @@ static const char DATA_ESPEASY_DEFAULT_MIN_CSS[] PROGMEM = {
 // #define USES_C002   // Domoticz MQTT
 // #define USES_C003   // Nodo telnet
 // #define USES_C004   // ThingSpeak
-// #define USES_C005   // Home Assistant (openHAB) MQTT
+ #define USES_C005   // Home Assistant (openHAB) MQTT
 // #define USES_C006   // PiDome MQTT
 // #define USES_C007   // Emoncms
-// #define USES_C008   // Generic HTTP
+ #define USES_C008   // Generic HTTP
 // #define USES_C009   // FHEM HTTP
-// #define USES_C010   // Generic UDP
+ #define USES_C010   // Generic UDP
 // #define USES_C011   // Generic HTTP Advanced
 // #define USES_C012   // Blynk HTTP
-// #define USES_C013   // ESPEasy P2P network
+ #define USES_C013   // ESPEasy P2P network
 // #define USES_C014   // homie 3 & 4dev MQTT
 // #define USES_C015   // Blynk
 // #define USES_C016   // Cache controller
